@@ -1,0 +1,231 @@
+(footprint "RD10RA8RVAT"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "CIT Relay and Switch RD10RA8RVAT, 8-position octal rotary DIP switch, right-angle VA pins, 2.54mm pitch")
+	(tags "rotary dip switch octal right angle CIT RD10")
+	(property "Reference" "REF**"
+		(at 0 -4.8 0)
+		(layer "F.SilkS")
+		(uuid "1a2b3c4d-0001-4000-8000-000000000001")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "RD10RA8RVAT"
+		(at 0 7.8 0)
+		(layer "F.Fab")
+		(uuid "1a2b3c4d-0002-4000-8000-000000000002")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6e9ec7fd-3907-4b3a-9de5-393cf6017a26")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0efb2b76-ea72-4026-b6d8-c672130e77d0")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -5.12 0.24)
+		(end -5.12 6.48)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "1a2b3c4d-0006-4000-8000-000000000006")
+	)
+	(fp_line
+		(start -5.12 6.48)
+		(end 5.12 6.48)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "1a2b3c4d-0007-4000-8000-000000000007")
+	)
+	(fp_line
+		(start -4.4 -0.4)
+		(end -3.8 0)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "1a2b3c4d-0013-4000-8000-000000000013")
+	)
+	(fp_line
+		(start -4.4 0.4)
+		(end -4.4 -0.4)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "1a2b3c4d-0012-4000-8000-000000000012")
+	)
+	(fp_line
+		(start -3.8 0)
+		(end -4.4 0.4)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "1a2b3c4d-0011-4000-8000-000000000011")
+	)
+	(fp_line
+		(start -3.8 0.24)
+		(end -5.12 0.24)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "1a2b3c4d-0009-4000-8000-000000000009")
+	)
+	(fp_line
+		(start 3.8 0.24)
+		(end 5.12 0.24)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "1a2b3c4d-0010-4000-8000-000000000010")
+	)
+	(fp_line
+		(start 5.12 6.48)
+		(end 5.12 0.24)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "1a2b3c4d-0008-4000-8000-000000000008")
+	)
+	(fp_rect
+		(start -5.35 -3.65)
+		(end 5.35 6.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "1a2b3c4d-0014-4000-8000-000000000014")
+	)
+	(fp_rect
+		(start -5 0.36)
+		(end 5 6.36)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "1a2b3c4d-0005-4000-8000-000000000005")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 3.36 0)
+		(layer "F.Fab")
+		(uuid "1a2b3c4d-0003-4000-8000-000000000003")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "FRONT / ACTUATOR"
+		(at 0 5.3 0)
+		(layer "F.Fab")
+		(uuid "1a2b3c4d-0004-4000-8000-000000000004")
+		(effects
+			(font
+				(size 0.75 0.75)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at -2.54 0)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1a2b3c4d-0015-4000-8000-000000000015")
+	)
+	(pad "2" thru_hole circle
+		(at 2.54 -2.54)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1a2b3c4d-0019-4000-8000-000000000019")
+	)
+	(pad "4" thru_hole circle
+		(at 2.54 0)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1a2b3c4d-0017-4000-8000-000000000017")
+	)
+	(pad "8" thru_hole circle
+		(at -2.54 -2.54)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1a2b3c4d-0018-4000-8000-000000000018")
+	)
+	(pad "C" thru_hole circle
+		(at 0 0)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1a2b3c4d-0016-4000-8000-000000000016")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../libraries/3dmodels/RD10RA8RVAT.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,22 @@
+# clangd configuration for stm32_som_v3.3 bare-metal STM32F407ZET6 firmware
+CompileFlags:
+  Add:
+    - --target=arm-none-eabi
+    - -mcpu=cortex-m4
+    - -mthumb
+    - -mfpu=fpv4-sp-d16
+    - -mfloat-abi=hard
+    - -ffreestanding
+    - -std=c11
+    - -xc
+    - -I/home/nikole/java-workspace2/ttl_cpu/kicad/stm32_som_v3.3/software/inc
+    - -isystem
+    - /usr/lib/gcc/arm-none-eabi/14.2.1/include
+    - -isystem
+    - /usr/lib/gcc/arm-none-eabi/14.2.1/include-fixed
+    - -isystem
+    - /usr/arm-none-eabi/include
+    - -Wall
+    - -Wextra
+  Remove:
+    - -fno-builtin

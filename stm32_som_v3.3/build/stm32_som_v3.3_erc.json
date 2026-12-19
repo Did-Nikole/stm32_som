@@ -1,0 +1,30 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-19T19:22:31+1300",
+    "kicad_version": "9.0.2",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/00000000-0000-0000-0000-000000009601",
+            "violations": [
+                {
+                    "description": "The current configuration does not include the symbol library 'LED'",
+                    "items": [
+                        {
+                            "description": "Symbol D4 [WS2812B]",
+                            "pos": {
+                                "x": 5.3975,
+                                "y": 0.5461
+                            },
+                            "uuid": "df7b414a-c7a0-4099-abcd-2a484060c091"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                }
+            ]
+        }
+    ],
+    "source": "stm32_som_v3.3.kicad_sch"
+}

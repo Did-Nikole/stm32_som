@@ -1,0 +1,2242 @@
+(kicad_symbol_lib
+	(version 20241209)
+	(generator "kicad_symbol_editor")
+	(generator_version "9.0")
+	(symbol "535090-5"
+		(pin_names
+			(offset 1.016)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at -5.58 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Value" "535090-5"
+			(at -4.318 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "din-c:TE_535090-5"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_locked" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "535090-5_0_1"
+			(rectangle
+				(start -10.16 40.386)
+				(end 10.16 -43.18)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type color)
+					(color 255 255 194 1)
+				)
+			)
+		)
+		(symbol "535090-5_1_1"
+			(pin bidirectional line
+				(at -12.7 38.1 0)
+				(length 2.54)
+				(name "A1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 35.56 0)
+				(length 2.54)
+				(name "A2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 33.02 0)
+				(length 2.54)
+				(name "A3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 30.48 0)
+				(length 2.54)
+				(name "A4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 27.94 0)
+				(length 2.54)
+				(name "A5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 25.4 0)
+				(length 2.54)
+				(name "A6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 22.86 0)
+				(length 2.54)
+				(name "A7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 20.32 0)
+				(length 2.54)
+				(name "A8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 17.78 0)
+				(length 2.54)
+				(name "A9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 15.24 0)
+				(length 2.54)
+				(name "A10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 12.7 0)
+				(length 2.54)
+				(name "A11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 10.16 0)
+				(length 2.54)
+				(name "A12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 7.62 0)
+				(length 2.54)
+				(name "A13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 5.08 0)
+				(length 2.54)
+				(name "A14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 2.54 0)
+				(length 2.54)
+				(name "A15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 0 0)
+				(length 2.54)
+				(name "A16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -2.54 0)
+				(length 2.54)
+				(name "A17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -5.08 0)
+				(length 2.54)
+				(name "A18"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A18"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -7.62 0)
+				(length 2.54)
+				(name "A19"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A19"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -10.16 0)
+				(length 2.54)
+				(name "A20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -12.7 0)
+				(length 2.54)
+				(name "A21"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A21"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -15.24 0)
+				(length 2.54)
+				(name "A22"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A22"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -17.78 0)
+				(length 2.54)
+				(name "A23"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A23"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -20.32 0)
+				(length 2.54)
+				(name "A24"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A24"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -22.86 0)
+				(length 2.54)
+				(name "A25"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A25"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -25.4 0)
+				(length 2.54)
+				(name "A26"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A26"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -27.94 0)
+				(length 2.54)
+				(name "A27"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A27"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -30.48 0)
+				(length 2.54)
+				(name "A28"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A28"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -33.02 0)
+				(length 2.54)
+				(name "A29"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A29"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -35.56 0)
+				(length 2.54)
+				(name "A30"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A30"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -38.1 0)
+				(length 2.54)
+				(name "A31"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A31"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -40.64 0)
+				(length 2.54)
+				(name "A32"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "A32"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "535090-5_2_1"
+			(pin bidirectional line
+				(at -12.7 38.1 0)
+				(length 2.54)
+				(name "B1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 35.56 0)
+				(length 2.54)
+				(name "B2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 33.02 0)
+				(length 2.54)
+				(name "B3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 30.48 0)
+				(length 2.54)
+				(name "B4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 27.94 0)
+				(length 2.54)
+				(name "B5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 25.4 0)
+				(length 2.54)
+				(name "B6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 22.86 0)
+				(length 2.54)
+				(name "B7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 20.32 0)
+				(length 2.54)
+				(name "B8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 17.78 0)
+				(length 2.54)
+				(name "B9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 15.24 0)
+				(length 2.54)
+				(name "B10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 12.7 0)
+				(length 2.54)
+				(name "B11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 10.16 0)
+				(length 2.54)
+				(name "B12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 7.62 0)
+				(length 2.54)
+				(name "B13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 5.08 0)
+				(length 2.54)
+				(name "B14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 2.54 0)
+				(length 2.54)
+				(name "B15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 0 0)
+				(length 2.54)
+				(name "B16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -2.54 0)
+				(length 2.54)
+				(name "B17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -5.08 0)
+				(length 2.54)
+				(name "B18"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B18"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -7.62 0)
+				(length 2.54)
+				(name "B19"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B19"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -10.16 0)
+				(length 2.54)
+				(name "B20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -12.7 0)
+				(length 2.54)
+				(name "B21"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B21"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -15.24 0)
+				(length 2.54)
+				(name "B22"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B22"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -17.78 0)
+				(length 2.54)
+				(name "B23"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B23"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -20.32 0)
+				(length 2.54)
+				(name "B24"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B24"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -22.86 0)
+				(length 2.54)
+				(name "B25"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B25"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -25.4 0)
+				(length 2.54)
+				(name "B26"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B26"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -27.94 0)
+				(length 2.54)
+				(name "B27"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B27"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -30.48 0)
+				(length 2.54)
+				(name "B28"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B28"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -33.02 0)
+				(length 2.54)
+				(name "B29"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B29"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -35.56 0)
+				(length 2.54)
+				(name "B30"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B30"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -38.1 0)
+				(length 2.54)
+				(name "B31"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B31"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -40.64 0)
+				(length 2.54)
+				(name "B32"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "B32"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "535090-5_3_1"
+			(pin bidirectional line
+				(at -12.7 38.1 0)
+				(length 2.54)
+				(name "C1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "C1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 35.56 0)
+				(length 2.54)
+				(name "C2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "C2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 33.02 0)
+				(length 2.54)
+				(name "C3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "C3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 30.48 0)
+				(length 2.54)
+				(name "C4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "C4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 27.94 0)
+				(length 2.54)
+				(name "C5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "C5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 25.4 0)
+				(length 2.54)
+				(name "C6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "C6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 22.86 0)
+				(length 2.54)
+				(name "C7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "C7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 20.32 0)
+				(length 2.54)
+				(name "C8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "C8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 17.78 0)
+				(length 2.54)
+				(name "C9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "C9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 15.24 0)
+				(length 2.54)
+				(name "C10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "C10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 12.7 0)
+				(length 2.54)
+				(name "C11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "C11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 10.16 0)
+				(length 2.54)
+				(name "C12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "C12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 7.62 0)
+				(length 2.54)
+				(name "C13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "C13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 5.08 0)
+				(length 2.54)
+				(name "C14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "C14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 2.54 0)
+				(length 2.54)
+				(name "C15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "C15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 0 0)
+				(length 2.54)
+				(name "C16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "C16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -2.54 0)
+				(length 2.54)
+				(name "C17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "C17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -5.08 0)
+				(length 2.54)
+				(name "C18"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "C18"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -7.62 0)
+				(length 2.54)
+				(name "C19"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "C19"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -10.16 0)
+				(length 2.54)
+				(name "C20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "C20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -12.7 0)
+				(length 2.54)
+				(name "C21"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "C21"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -15.24 0)
+				(length 2.54)
+				(name "C22"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "C22"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -17.78 0)
+				(length 2.54)
+				(name "C23"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "C23"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -20.32 0)
+				(length 2.54)
+				(name "C24"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "C24"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -22.86 0)
+				(length 2.54)
+				(name "C25"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "C25"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -25.4 0)
+				(length 2.54)
+				(name "C26"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "C26"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -27.94 0)
+				(length 2.54)
+				(name "C27"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "C27"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -30.48 0)
+				(length 2.54)
+				(name "C28"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "C28"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -33.02 0)
+				(length 2.54)
+				(name "C29"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "C29"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -35.56 0)
+				(length 2.54)
+				(name "C30"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "C30"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -38.1 0)
+				(length 2.54)
+				(name "C31"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "C31"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -40.64 0)
+				(length 2.54)
+				(name "C32"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "C32"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "86093967113755ELF"
+		(pin_names
+			(offset 1.016)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at -5.58 124.46 0)
+			(effects (font (size 1.27 1.27)) (justify left bottom) (hide yes))
+		)
+		(property "Value" "86093967113755ELF"
+			(at -4.318 0 0)
+			(effects (font (size 1.27 1.27)) (justify left bottom) (hide yes))
+		)
+		(property "Footprint" "din-c:AMPHENOL_86093967113755ELF"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) (justify bottom) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" "DIN 41612 Type C 96-Pin Right-Angle Male"
+			(at 0 0 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(symbol "86093967113755ELF_0_1"
+			(rectangle (start -10.16 40.386) (end 10.16 -43.18)
+				(stroke (width 0) (type solid))
+				(fill (type color) (color 255 255 194 1))
+			)
+		)
+		(symbol "86093967113755ELF_1_1"
+			(pin passive line (at -12.7 38.1 0) (length 2.54)
+				(name "A1" (effects (font (size 1.27 1.27))))
+				(number "A1" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 35.56 0) (length 2.54)
+				(name "A2" (effects (font (size 1.27 1.27))))
+				(number "A2" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 33.02 0) (length 2.54)
+				(name "A3" (effects (font (size 1.27 1.27))))
+				(number "A3" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 30.48 0) (length 2.54)
+				(name "A4" (effects (font (size 1.27 1.27))))
+				(number "A4" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 27.94 0) (length 2.54)
+				(name "A5" (effects (font (size 1.27 1.27))))
+				(number "A5" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 25.4 0) (length 2.54)
+				(name "A6" (effects (font (size 1.27 1.27))))
+				(number "A6" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 22.86 0) (length 2.54)
+				(name "A7" (effects (font (size 1.27 1.27))))
+				(number "A7" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 20.32 0) (length 2.54)
+				(name "A8" (effects (font (size 1.27 1.27))))
+				(number "A8" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 17.78 0) (length 2.54)
+				(name "A9" (effects (font (size 1.27 1.27))))
+				(number "A9" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 15.24 0) (length 2.54)
+				(name "A10" (effects (font (size 1.27 1.27))))
+				(number "A10" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 12.7 0) (length 2.54)
+				(name "A11" (effects (font (size 1.27 1.27))))
+				(number "A11" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 10.16 0) (length 2.54)
+				(name "A12" (effects (font (size 1.27 1.27))))
+				(number "A12" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 7.62 0) (length 2.54)
+				(name "A13" (effects (font (size 1.27 1.27))))
+				(number "A13" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 5.08 0) (length 2.54)
+				(name "A14" (effects (font (size 1.27 1.27))))
+				(number "A14" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 2.54 0) (length 2.54)
+				(name "A15" (effects (font (size 1.27 1.27))))
+				(number "A15" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 0.0 0) (length 2.54)
+				(name "A16" (effects (font (size 1.27 1.27))))
+				(number "A16" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -2.54 0) (length 2.54)
+				(name "A17" (effects (font (size 1.27 1.27))))
+				(number "A17" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -5.08 0) (length 2.54)
+				(name "A18" (effects (font (size 1.27 1.27))))
+				(number "A18" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -7.62 0) (length 2.54)
+				(name "A19" (effects (font (size 1.27 1.27))))
+				(number "A19" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -10.16 0) (length 2.54)
+				(name "A20" (effects (font (size 1.27 1.27))))
+				(number "A20" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -12.7 0) (length 2.54)
+				(name "A21" (effects (font (size 1.27 1.27))))
+				(number "A21" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -15.24 0) (length 2.54)
+				(name "A22" (effects (font (size 1.27 1.27))))
+				(number "A22" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -17.78 0) (length 2.54)
+				(name "A23" (effects (font (size 1.27 1.27))))
+				(number "A23" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -20.32 0) (length 2.54)
+				(name "A24" (effects (font (size 1.27 1.27))))
+				(number "A24" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -22.86 0) (length 2.54)
+				(name "A25" (effects (font (size 1.27 1.27))))
+				(number "A25" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -25.4 0) (length 2.54)
+				(name "A26" (effects (font (size 1.27 1.27))))
+				(number "A26" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -27.94 0) (length 2.54)
+				(name "A27" (effects (font (size 1.27 1.27))))
+				(number "A27" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -30.48 0) (length 2.54)
+				(name "A28" (effects (font (size 1.27 1.27))))
+				(number "A28" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -33.02 0) (length 2.54)
+				(name "A29" (effects (font (size 1.27 1.27))))
+				(number "A29" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -35.56 0) (length 2.54)
+				(name "A30" (effects (font (size 1.27 1.27))))
+				(number "A30" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -38.1 0) (length 2.54)
+				(name "A31" (effects (font (size 1.27 1.27))))
+				(number "A31" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -40.64 0) (length 2.54)
+				(name "A32" (effects (font (size 1.27 1.27))))
+				(number "A32" (effects (font (size 1.27 1.27))))
+			)
+		)
+		(symbol "86093967113755ELF_2_1"
+			(pin passive line (at -12.7 38.1 0) (length 2.54)
+				(name "B1" (effects (font (size 1.27 1.27))))
+				(number "B1" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 35.56 0) (length 2.54)
+				(name "B2" (effects (font (size 1.27 1.27))))
+				(number "B2" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 33.02 0) (length 2.54)
+				(name "B3" (effects (font (size 1.27 1.27))))
+				(number "B3" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 30.48 0) (length 2.54)
+				(name "B4" (effects (font (size 1.27 1.27))))
+				(number "B4" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 27.94 0) (length 2.54)
+				(name "B5" (effects (font (size 1.27 1.27))))
+				(number "B5" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 25.4 0) (length 2.54)
+				(name "B6" (effects (font (size 1.27 1.27))))
+				(number "B6" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 22.86 0) (length 2.54)
+				(name "B7" (effects (font (size 1.27 1.27))))
+				(number "B7" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 20.32 0) (length 2.54)
+				(name "B8" (effects (font (size 1.27 1.27))))
+				(number "B8" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 17.78 0) (length 2.54)
+				(name "B9" (effects (font (size 1.27 1.27))))
+				(number "B9" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 15.24 0) (length 2.54)
+				(name "B10" (effects (font (size 1.27 1.27))))
+				(number "B10" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 12.7 0) (length 2.54)
+				(name "B11" (effects (font (size 1.27 1.27))))
+				(number "B11" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 10.16 0) (length 2.54)
+				(name "B12" (effects (font (size 1.27 1.27))))
+				(number "B12" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 7.62 0) (length 2.54)
+				(name "B13" (effects (font (size 1.27 1.27))))
+				(number "B13" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 5.08 0) (length 2.54)
+				(name "B14" (effects (font (size 1.27 1.27))))
+				(number "B14" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 2.54 0) (length 2.54)
+				(name "B15" (effects (font (size 1.27 1.27))))
+				(number "B15" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 0.0 0) (length 2.54)
+				(name "B16" (effects (font (size 1.27 1.27))))
+				(number "B16" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -2.54 0) (length 2.54)
+				(name "B17" (effects (font (size 1.27 1.27))))
+				(number "B17" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -5.08 0) (length 2.54)
+				(name "B18" (effects (font (size 1.27 1.27))))
+				(number "B18" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -7.62 0) (length 2.54)
+				(name "B19" (effects (font (size 1.27 1.27))))
+				(number "B19" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -10.16 0) (length 2.54)
+				(name "B20" (effects (font (size 1.27 1.27))))
+				(number "B20" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -12.7 0) (length 2.54)
+				(name "B21" (effects (font (size 1.27 1.27))))
+				(number "B21" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -15.24 0) (length 2.54)
+				(name "B22" (effects (font (size 1.27 1.27))))
+				(number "B22" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -17.78 0) (length 2.54)
+				(name "B23" (effects (font (size 1.27 1.27))))
+				(number "B23" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -20.32 0) (length 2.54)
+				(name "B24" (effects (font (size 1.27 1.27))))
+				(number "B24" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -22.86 0) (length 2.54)
+				(name "B25" (effects (font (size 1.27 1.27))))
+				(number "B25" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -25.4 0) (length 2.54)
+				(name "B26" (effects (font (size 1.27 1.27))))
+				(number "B26" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -27.94 0) (length 2.54)
+				(name "B27" (effects (font (size 1.27 1.27))))
+				(number "B27" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -30.48 0) (length 2.54)
+				(name "B28" (effects (font (size 1.27 1.27))))
+				(number "B28" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -33.02 0) (length 2.54)
+				(name "B29" (effects (font (size 1.27 1.27))))
+				(number "B29" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -35.56 0) (length 2.54)
+				(name "B30" (effects (font (size 1.27 1.27))))
+				(number "B30" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -38.1 0) (length 2.54)
+				(name "B31" (effects (font (size 1.27 1.27))))
+				(number "B31" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -40.64 0) (length 2.54)
+				(name "B32" (effects (font (size 1.27 1.27))))
+				(number "B32" (effects (font (size 1.27 1.27))))
+			)
+		)
+		(symbol "86093967113755ELF_3_1"
+			(pin passive line (at -12.7 38.1 0) (length 2.54)
+				(name "C1" (effects (font (size 1.27 1.27))))
+				(number "C1" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 35.56 0) (length 2.54)
+				(name "C2" (effects (font (size 1.27 1.27))))
+				(number "C2" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 33.02 0) (length 2.54)
+				(name "C3" (effects (font (size 1.27 1.27))))
+				(number "C3" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 30.48 0) (length 2.54)
+				(name "C4" (effects (font (size 1.27 1.27))))
+				(number "C4" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 27.94 0) (length 2.54)
+				(name "C5" (effects (font (size 1.27 1.27))))
+				(number "C5" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 25.4 0) (length 2.54)
+				(name "C6" (effects (font (size 1.27 1.27))))
+				(number "C6" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 22.86 0) (length 2.54)
+				(name "C7" (effects (font (size 1.27 1.27))))
+				(number "C7" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 20.32 0) (length 2.54)
+				(name "C8" (effects (font (size 1.27 1.27))))
+				(number "C8" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 17.78 0) (length 2.54)
+				(name "C9" (effects (font (size 1.27 1.27))))
+				(number "C9" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 15.24 0) (length 2.54)
+				(name "C10" (effects (font (size 1.27 1.27))))
+				(number "C10" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 12.7 0) (length 2.54)
+				(name "C11" (effects (font (size 1.27 1.27))))
+				(number "C11" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 10.16 0) (length 2.54)
+				(name "C12" (effects (font (size 1.27 1.27))))
+				(number "C12" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 7.62 0) (length 2.54)
+				(name "C13" (effects (font (size 1.27 1.27))))
+				(number "C13" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 5.08 0) (length 2.54)
+				(name "C14" (effects (font (size 1.27 1.27))))
+				(number "C14" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 2.54 0) (length 2.54)
+				(name "C15" (effects (font (size 1.27 1.27))))
+				(number "C15" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 0.0 0) (length 2.54)
+				(name "C16" (effects (font (size 1.27 1.27))))
+				(number "C16" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -2.54 0) (length 2.54)
+				(name "C17" (effects (font (size 1.27 1.27))))
+				(number "C17" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -5.08 0) (length 2.54)
+				(name "C18" (effects (font (size 1.27 1.27))))
+				(number "C18" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -7.62 0) (length 2.54)
+				(name "C19" (effects (font (size 1.27 1.27))))
+				(number "C19" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -10.16 0) (length 2.54)
+				(name "C20" (effects (font (size 1.27 1.27))))
+				(number "C20" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -12.7 0) (length 2.54)
+				(name "C21" (effects (font (size 1.27 1.27))))
+				(number "C21" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -15.24 0) (length 2.54)
+				(name "C22" (effects (font (size 1.27 1.27))))
+				(number "C22" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -17.78 0) (length 2.54)
+				(name "C23" (effects (font (size 1.27 1.27))))
+				(number "C23" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -20.32 0) (length 2.54)
+				(name "C24" (effects (font (size 1.27 1.27))))
+				(number "C24" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -22.86 0) (length 2.54)
+				(name "C25" (effects (font (size 1.27 1.27))))
+				(number "C25" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -25.4 0) (length 2.54)
+				(name "C26" (effects (font (size 1.27 1.27))))
+				(number "C26" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -27.94 0) (length 2.54)
+				(name "C27" (effects (font (size 1.27 1.27))))
+				(number "C27" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -30.48 0) (length 2.54)
+				(name "C28" (effects (font (size 1.27 1.27))))
+				(number "C28" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -33.02 0) (length 2.54)
+				(name "C29" (effects (font (size 1.27 1.27))))
+				(number "C29" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -35.56 0) (length 2.54)
+				(name "C30" (effects (font (size 1.27 1.27))))
+				(number "C30" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -38.1 0) (length 2.54)
+				(name "C31" (effects (font (size 1.27 1.27))))
+				(number "C31" (effects (font (size 1.27 1.27))))
+			)
+			(pin passive line (at -12.7 -40.64 0) (length 2.54)
+				(name "C32" (effects (font (size 1.27 1.27))))
+				(number "C32" (effects (font (size 1.27 1.27))))
+			)
+		)
+	)
+)

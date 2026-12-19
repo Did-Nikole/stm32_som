@@ -1,0 +1,32 @@
+# KiCad temporary, cache, and backup files
+*-backups/
+fp-info-cache
+*.bak
+*.bck
+*.lck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-cache.lib
+*_autosave-*
+~*.lck
+temp-*.dsn
+temp-*.ses
+
+# MCP / tool checkpoints
+.mcp-checkpoints/
+
+# Firmware build outputs
+stm32_som_v3.3/software/build/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+*.swp
+*~
