@@ -39,7 +39,12 @@ A compact, high-density **STM32F407 / STM32F429** System-on-Module (SOM) designe
 │   ├── docs/                # Mezzanine pinout & SD-Card auto-updater architecture docs
 │   ├── jig/                 # 3D-printable OpenSCAD & STL test/programming cradle
 │   ├── production/          # JLCPCB BOM, CPL, Gerbers, and fabrication ZIP
-│   └── software/            # Bootloader & application firmware, linker scripts, Makefile
+│   └── software/            # Two-part firmware suite (testsuite + bootloader submodule + blinky)
+│       ├── testsuite/       # Bare-metal SOM hardware self-test firmware
+│       ├── bootloader/      # Git submodule (Did-Nikole/stm32_sdcard_bootloader)
+│       ├── blinky/          # Placeholder main application (@ 0x08010000) + firmware.upd
+│       ├── Makefile         # Unified build & flash orchestration
+│       └── testsuite.py     # Automated build/flash/reboot/verify runner
 ├── libraries/               # Self-contained custom KiCad symbols, footprints & 3D models
 ├── archive/                 # Compressed archives of earlier hardware revisions
 │   ├── stm32_som_v1.tar.gz  # Revision 1 archive
@@ -57,6 +62,26 @@ A compact, high-density **STM32F407 / STM32F429** System-on-Module (SOM) designe
 - **Test / Programming Jig:** [stm32_som_v3.3/jig/](stm32_som_v3.3/jig/) (OpenSCAD sources, `.stl` files, and assembly preview)
 - **Manufacturing Files:** [stm32_som_v3.3/production/](stm32_som_v3.3/production/) (JLCPCB BOM/CPL & Gerbers)
 - **Firmware Source:** [stm32_som_v3.3/software/](stm32_som_v3.3/software/)
+
+---
+
+## Cloning & Building Software
+
+Clone with `--recursive` to fetch the `stm32_sdcard_bootloader` submodule:
+
+```bash
+git clone --recursive https://github.com/Did-Nikole/stm32_som.git
+```
+
+Build everything (`bootloader`, `blinky` + `firmware.upd`, and `testsuite`):
+
+```bash
+cd stm32_som_v3.3/software
+make                    # Build all for STM32F407ZET6 (or TARGET=f429zgt6)
+make all-targets        # Build all for both f407zet6 and f429zgt6
+make flash-all          # Flash bootloader (0x08000000) + blinky (0x08010000)
+python3 testsuite.py    # Build, flash, reboot, and verify SOM over USB-C CDC
+```
 
 ---
 

@@ -17,6 +17,9 @@ temp-*.ses
 
 # Firmware build outputs
 stm32_som_v3.3/software/build/
+stm32_som_v3.3/software/*/build/
+__pycache__/
+*.pyc
 *.o
 *.d
 *.elf
