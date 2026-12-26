@@ -3924,7 +3924,7 @@
 				)
 			)
 		)
-		(property "Value" "STM32F407ZET6"
+		(property "Value" "STM32F429ZGT6"
 			(at 0 12.35 0)
 			(layer "F.Fab")
 			(uuid "e1a67564-d381-4cfa-b8c2-b80147b2e1da")

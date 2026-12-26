@@ -5,7 +5,7 @@
 	(uuid "00000000-0000-0000-0000-000000009601")
 	(paper "A2")
 	(title_block
-		(title "STM32F407ZET6 Core Mezzanine Module (SOM)")
+		(title "STM32F429ZGT6 Core Mezzanine Module (SOM)")
 		(date "2026-12-04")
 		(rev "3.3r3")
 		(company "OpenApptNZ LTD")
@@ -2457,7 +2457,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "MCU_ST_STM32F4:STM32F407ZETx"
+		(symbol "MCU_ST_STM32F4:STM32F429ZGTx"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -2470,7 +2470,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "STM32F407ZETx"
+			(property "Value" "STM32F429ZGTx"
 				(at 20.32 90.17 0)
 				(effects
 					(font
@@ -2489,7 +2489,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32f407ze.pdf"
+			(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32f429zg.pdf"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2498,7 +2498,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "STMicroelectronics Arm Cortex-M4 MCU, 512KB flash, 192KB RAM, 168 MHz, 1.8-3.6V, 114 GPIO, LQFP144"
+			(property "Description" "STMicroelectronics Arm Cortex-M4 MCU, 1024KB flash, 256KB RAM, 180 MHz, 1.8-3.6V, 114 GPIO, LQFP144"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2507,7 +2507,7 @@
 					(hide yes)
 				)
 			)
-			(property "ki_keywords" "Arm Cortex-M4 STM32F4 STM32F407/417"
+			(property "ki_keywords" "Arm Cortex-M4 STM32F4 STM32F429/439"
 				(at 0 0 0)
 				(effects
 					(font
@@ -2525,7 +2525,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "STM32F407ZETx_0_1"
+			(symbol "STM32F429ZGTx_0_1"
 				(rectangle
 					(start -27.94 -88.9)
 					(end 27.94 88.9)
@@ -2538,7 +2538,7 @@
 					)
 				)
 			)
-			(symbol "STM32F407ZETx_1_1"
+			(symbol "STM32F429ZGTx_1_1"
 				(pin input line
 					(at -33.02 83.82 0)
 					(length 5.08)
@@ -2666,7 +2666,7 @@
 							)
 						)
 					)
-					(alternate "FSMC_A10" bidirectional line)
+					(alternate "FMC_A10" bidirectional line)
 				)
 				(pin bidirectional line
 					(at -33.02 55.88 0)
@@ -2685,7 +2685,7 @@
 							)
 						)
 					)
-					(alternate "FSMC_A11" bidirectional line)
+					(alternate "FMC_A11" bidirectional line)
 				)
 				(pin bidirectional line
 					(at -33.02 53.34 0)
@@ -2704,7 +2704,7 @@
 							)
 						)
 					)
-					(alternate "FSMC_A12" bidirectional line)
+					(alternate "FMC_A12" bidirectional line)
 				)
 				(pin bidirectional line
 					(at -33.02 50.8 0)
@@ -2723,7 +2723,7 @@
 							)
 						)
 					)
-					(alternate "FSMC_A13" bidirectional line)
+					(alternate "FMC_A13" bidirectional line)
 				)
 				(pin bidirectional line
 					(at -33.02 48.26 0)
@@ -2742,7 +2742,8 @@
 							)
 						)
 					)
-					(alternate "FSMC_A14" bidirectional line)
+					(alternate "FMC_A14" bidirectional line)
+					(alternate "FMC_BA0" bidirectional line)
 				)
 				(pin bidirectional line
 					(at -33.02 45.72 0)
@@ -2761,7 +2762,8 @@
 							)
 						)
 					)
-					(alternate "FSMC_A15" bidirectional line)
+					(alternate "FMC_A15" bidirectional line)
+					(alternate "FMC_BA1" bidirectional line)
 				)
 				(pin bidirectional line
 					(at -33.02 43.18 0)
@@ -2780,7 +2782,9 @@
 							)
 						)
 					)
-					(alternate "FSMC_INT2" bidirectional line)
+					(alternate "DCMI_D12" bidirectional line)
+					(alternate "FMC_INT2" bidirectional line)
+					(alternate "LTDC_R7" bidirectional line)
 				)
 				(pin bidirectional line
 					(at -33.02 40.64 0)
@@ -2799,7 +2803,9 @@
 							)
 						)
 					)
-					(alternate "FSMC_INT3" bidirectional line)
+					(alternate "DCMI_D13" bidirectional line)
+					(alternate "FMC_INT3" bidirectional line)
+					(alternate "LTDC_CLK" bidirectional line)
 					(alternate "USART6_CK" bidirectional line)
 				)
 				(pin bidirectional line
@@ -2820,6 +2826,8 @@
 						)
 					)
 					(alternate "ETH_PPS_OUT" bidirectional line)
+					(alternate "FMC_SDCLK" bidirectional line)
+					(alternate "SPI6_NSS" bidirectional line)
 					(alternate "USART6_RTS" bidirectional line)
 				)
 				(pin bidirectional line
@@ -2840,8 +2848,9 @@
 						)
 					)
 					(alternate "DAC_EXTI9" bidirectional line)
-					(alternate "FSMC_NCE3" bidirectional line)
-					(alternate "FSMC_NE2" bidirectional line)
+					(alternate "DCMI_VSYNC" bidirectional line)
+					(alternate "FMC_NCE3" bidirectional line)
+					(alternate "FMC_NE2" bidirectional line)
 					(alternate "USART6_RX" bidirectional line)
 				)
 				(pin bidirectional line
@@ -2861,8 +2870,11 @@
 							)
 						)
 					)
-					(alternate "FSMC_NCE4_1" bidirectional line)
-					(alternate "FSMC_NE3" bidirectional line)
+					(alternate "DCMI_D2" bidirectional line)
+					(alternate "FMC_NCE4_1" bidirectional line)
+					(alternate "FMC_NE3" bidirectional line)
+					(alternate "LTDC_B2" bidirectional line)
+					(alternate "LTDC_G3" bidirectional line)
 				)
 				(pin bidirectional line
 					(at -33.02 30.48 0)
@@ -2884,8 +2896,10 @@
 					(alternate "ADC1_EXTI11" bidirectional line)
 					(alternate "ADC2_EXTI11" bidirectional line)
 					(alternate "ADC3_EXTI11" bidirectional line)
+					(alternate "DCMI_D3" bidirectional line)
 					(alternate "ETH_TX_EN" bidirectional line)
-					(alternate "FSMC_NCE4_2" bidirectional line)
+					(alternate "FMC_NCE4_2" bidirectional line)
+					(alternate "LTDC_B3" bidirectional line)
 				)
 				(pin bidirectional line
 					(at -33.02 27.94 0)
@@ -2904,7 +2918,10 @@
 							)
 						)
 					)
-					(alternate "FSMC_NE4" bidirectional line)
+					(alternate "FMC_NE4" bidirectional line)
+					(alternate "LTDC_B1" bidirectional line)
+					(alternate "LTDC_B4" bidirectional line)
+					(alternate "SPI6_MISO" bidirectional line)
 					(alternate "USART6_RTS" bidirectional line)
 				)
 				(pin bidirectional line
@@ -2925,7 +2942,8 @@
 						)
 					)
 					(alternate "ETH_TXD0" bidirectional line)
-					(alternate "FSMC_A24" bidirectional line)
+					(alternate "FMC_A24" bidirectional line)
+					(alternate "SPI6_SCK" bidirectional line)
 					(alternate "USART6_CTS" bidirectional line)
 				)
 				(pin bidirectional line
@@ -2946,7 +2964,8 @@
 						)
 					)
 					(alternate "ETH_TXD1" bidirectional line)
-					(alternate "FSMC_A25" bidirectional line)
+					(alternate "FMC_A25" bidirectional line)
+					(alternate "SPI6_MOSI" bidirectional line)
 					(alternate "USART6_TX" bidirectional line)
 				)
 				(pin bidirectional line
@@ -2970,6 +2989,7 @@
 					(alternate "ADC2_EXTI15" bidirectional line)
 					(alternate "ADC3_EXTI15" bidirectional line)
 					(alternate "DCMI_D13" bidirectional line)
+					(alternate "FMC_SDNCAS" bidirectional line)
 					(alternate "USART6_CTS" bidirectional line)
 				)
 				(pin bidirectional line
@@ -2989,7 +3009,7 @@
 							)
 						)
 					)
-					(alternate "FSMC_A0" bidirectional line)
+					(alternate "FMC_A0" bidirectional line)
 					(alternate "I2C2_SDA" bidirectional line)
 				)
 				(pin bidirectional line
@@ -3009,7 +3029,7 @@
 							)
 						)
 					)
-					(alternate "FSMC_A1" bidirectional line)
+					(alternate "FMC_A1" bidirectional line)
 					(alternate "I2C2_SCL" bidirectional line)
 				)
 				(pin bidirectional line
@@ -3029,7 +3049,7 @@
 							)
 						)
 					)
-					(alternate "FSMC_A2" bidirectional line)
+					(alternate "FMC_A2" bidirectional line)
 					(alternate "I2C2_SMBA" bidirectional line)
 				)
 				(pin bidirectional line
@@ -3050,7 +3070,7 @@
 						)
 					)
 					(alternate "ADC3_IN9" bidirectional line)
-					(alternate "FSMC_A3" bidirectional line)
+					(alternate "FMC_A3" bidirectional line)
 				)
 				(pin bidirectional line
 					(at -33.02 5.08 0)
@@ -3070,7 +3090,7 @@
 						)
 					)
 					(alternate "ADC3_IN14" bidirectional line)
-					(alternate "FSMC_A4" bidirectional line)
+					(alternate "FMC_A4" bidirectional line)
 				)
 				(pin bidirectional line
 					(at -33.02 2.54 0)
@@ -3090,7 +3110,7 @@
 						)
 					)
 					(alternate "ADC3_IN15" bidirectional line)
-					(alternate "FSMC_A5" bidirectional line)
+					(alternate "FMC_A5" bidirectional line)
 				)
 				(pin bidirectional line
 					(at -33.02 0 0)
@@ -3110,8 +3130,11 @@
 						)
 					)
 					(alternate "ADC3_IN4" bidirectional line)
-					(alternate "FSMC_NIORD" bidirectional line)
+					(alternate "FMC_NIORD" bidirectional line)
+					(alternate "SAI1_SD_B" bidirectional line)
+					(alternate "SPI5_NSS" bidirectional line)
 					(alternate "TIM10_CH1" bidirectional line)
+					(alternate "UART7_RX" bidirectional line)
 				)
 				(pin bidirectional line
 					(at -33.02 -2.54 0)
@@ -3131,8 +3154,11 @@
 						)
 					)
 					(alternate "ADC3_IN5" bidirectional line)
-					(alternate "FSMC_NREG" bidirectional line)
+					(alternate "FMC_NREG" bidirectional line)
+					(alternate "SAI1_MCLK_B" bidirectional line)
+					(alternate "SPI5_SCK" bidirectional line)
 					(alternate "TIM11_CH1" bidirectional line)
+					(alternate "UART7_TX" bidirectional line)
 				)
 				(pin bidirectional line
 					(at -33.02 -5.08 0)
@@ -3152,7 +3178,9 @@
 						)
 					)
 					(alternate "ADC3_IN6" bidirectional line)
-					(alternate "FSMC_NIOWR" bidirectional line)
+					(alternate "FMC_NIOWR" bidirectional line)
+					(alternate "SAI1_SCK_B" bidirectional line)
+					(alternate "SPI5_MISO" bidirectional line)
 					(alternate "TIM13_CH1" bidirectional line)
 				)
 				(pin bidirectional line
@@ -3174,7 +3202,9 @@
 					)
 					(alternate "ADC3_IN7" bidirectional line)
 					(alternate "DAC_EXTI9" bidirectional line)
-					(alternate "FSMC_CD" bidirectional line)
+					(alternate "FMC_CD" bidirectional line)
+					(alternate "SAI1_FS_B" bidirectional line)
+					(alternate "SPI5_MOSI" bidirectional line)
 					(alternate "TIM14_CH1" bidirectional line)
 				)
 				(pin bidirectional line
@@ -3195,7 +3225,9 @@
 						)
 					)
 					(alternate "ADC3_IN8" bidirectional line)
-					(alternate "FSMC_INTR" bidirectional line)
+					(alternate "DCMI_D11" bidirectional line)
+					(alternate "FMC_INTR" bidirectional line)
+					(alternate "LTDC_DE" bidirectional line)
 				)
 				(pin bidirectional line
 					(at -33.02 -12.7 0)
@@ -3218,6 +3250,8 @@
 					(alternate "ADC2_EXTI11" bidirectional line)
 					(alternate "ADC3_EXTI11" bidirectional line)
 					(alternate "DCMI_D12" bidirectional line)
+					(alternate "FMC_SDNRAS" bidirectional line)
+					(alternate "SPI5_MOSI" bidirectional line)
 				)
 				(pin bidirectional line
 					(at -33.02 -15.24 0)
@@ -3236,7 +3270,7 @@
 							)
 						)
 					)
-					(alternate "FSMC_A6" bidirectional line)
+					(alternate "FMC_A6" bidirectional line)
 				)
 				(pin bidirectional line
 					(at -33.02 -17.78 0)
@@ -3255,7 +3289,7 @@
 							)
 						)
 					)
-					(alternate "FSMC_A7" bidirectional line)
+					(alternate "FMC_A7" bidirectional line)
 				)
 				(pin bidirectional line
 					(at -33.02 -20.32 0)
@@ -3274,7 +3308,7 @@
 							)
 						)
 					)
-					(alternate "FSMC_A8" bidirectional line)
+					(alternate "FMC_A8" bidirectional line)
 				)
 				(pin bidirectional line
 					(at -33.02 -22.86 0)
@@ -3296,7 +3330,7 @@
 					(alternate "ADC1_EXTI15" bidirectional line)
 					(alternate "ADC2_EXTI15" bidirectional line)
 					(alternate "ADC3_EXTI15" bidirectional line)
-					(alternate "FSMC_A9" bidirectional line)
+					(alternate "FMC_A9" bidirectional line)
 				)
 				(pin bidirectional line
 					(at -33.02 -27.94 0)
@@ -3316,8 +3350,9 @@
 						)
 					)
 					(alternate "DCMI_D2" bidirectional line)
-					(alternate "FSMC_NBL0" bidirectional line)
+					(alternate "FMC_NBL0" bidirectional line)
 					(alternate "TIM4_ETR" bidirectional line)
+					(alternate "UART8_RX" bidirectional line)
 				)
 				(pin bidirectional line
 					(at -33.02 -30.48 0)
@@ -3337,7 +3372,8 @@
 						)
 					)
 					(alternate "DCMI_D3" bidirectional line)
-					(alternate "FSMC_NBL1" bidirectional line)
+					(alternate "FMC_NBL1" bidirectional line)
+					(alternate "UART8_TX" bidirectional line)
 				)
 				(pin bidirectional line
 					(at -33.02 -33.02 0)
@@ -3357,7 +3393,9 @@
 						)
 					)
 					(alternate "ETH_TXD3" bidirectional line)
-					(alternate "FSMC_A23" bidirectional line)
+					(alternate "FMC_A23" bidirectional line)
+					(alternate "SAI1_MCLK_A" bidirectional line)
+					(alternate "SPI4_SCK" bidirectional line)
 					(alternate "SYS_TRACECLK" bidirectional line)
 				)
 				(pin bidirectional line
@@ -3377,7 +3415,8 @@
 							)
 						)
 					)
-					(alternate "FSMC_A19" bidirectional line)
+					(alternate "FMC_A19" bidirectional line)
+					(alternate "SAI1_SD_B" bidirectional line)
 					(alternate "SYS_TRACED0" bidirectional line)
 				)
 				(pin bidirectional line
@@ -3398,7 +3437,10 @@
 						)
 					)
 					(alternate "DCMI_D4" bidirectional line)
-					(alternate "FSMC_A20" bidirectional line)
+					(alternate "FMC_A20" bidirectional line)
+					(alternate "LTDC_B0" bidirectional line)
+					(alternate "SAI1_FS_A" bidirectional line)
+					(alternate "SPI4_NSS" bidirectional line)
 					(alternate "SYS_TRACED1" bidirectional line)
 				)
 				(pin bidirectional line
@@ -3419,7 +3461,10 @@
 						)
 					)
 					(alternate "DCMI_D6" bidirectional line)
-					(alternate "FSMC_A21" bidirectional line)
+					(alternate "FMC_A21" bidirectional line)
+					(alternate "LTDC_G0" bidirectional line)
+					(alternate "SAI1_SCK_A" bidirectional line)
+					(alternate "SPI4_MISO" bidirectional line)
 					(alternate "SYS_TRACED2" bidirectional line)
 					(alternate "TIM9_CH1" bidirectional line)
 				)
@@ -3441,7 +3486,10 @@
 						)
 					)
 					(alternate "DCMI_D7" bidirectional line)
-					(alternate "FSMC_A22" bidirectional line)
+					(alternate "FMC_A22" bidirectional line)
+					(alternate "LTDC_G1" bidirectional line)
+					(alternate "SAI1_SD_A" bidirectional line)
+					(alternate "SPI4_MOSI" bidirectional line)
 					(alternate "SYS_TRACED3" bidirectional line)
 					(alternate "TIM9_CH2" bidirectional line)
 				)
@@ -3462,9 +3510,10 @@
 							)
 						)
 					)
-					(alternate "FSMC_D4" bidirectional line)
-					(alternate "FSMC_DA4" bidirectional line)
+					(alternate "FMC_D4" bidirectional line)
+					(alternate "FMC_DA4" bidirectional line)
 					(alternate "TIM1_ETR" bidirectional line)
+					(alternate "UART7_RX" bidirectional line)
 				)
 				(pin bidirectional line
 					(at -33.02 -48.26 0)
@@ -3483,9 +3532,10 @@
 							)
 						)
 					)
-					(alternate "FSMC_D5" bidirectional line)
-					(alternate "FSMC_DA5" bidirectional line)
+					(alternate "FMC_D5" bidirectional line)
+					(alternate "FMC_DA5" bidirectional line)
 					(alternate "TIM1_CH1N" bidirectional line)
+					(alternate "UART7_TX" bidirectional line)
 				)
 				(pin bidirectional line
 					(at -33.02 -50.8 0)
@@ -3505,8 +3555,8 @@
 						)
 					)
 					(alternate "DAC_EXTI9" bidirectional line)
-					(alternate "FSMC_D6" bidirectional line)
-					(alternate "FSMC_DA6" bidirectional line)
+					(alternate "FMC_D6" bidirectional line)
+					(alternate "FMC_DA6" bidirectional line)
 					(alternate "TIM1_CH1" bidirectional line)
 				)
 				(pin bidirectional line
@@ -3526,8 +3576,8 @@
 							)
 						)
 					)
-					(alternate "FSMC_D7" bidirectional line)
-					(alternate "FSMC_DA7" bidirectional line)
+					(alternate "FMC_D7" bidirectional line)
+					(alternate "FMC_DA7" bidirectional line)
 					(alternate "TIM1_CH2N" bidirectional line)
 				)
 				(pin bidirectional line
@@ -3550,8 +3600,10 @@
 					(alternate "ADC1_EXTI11" bidirectional line)
 					(alternate "ADC2_EXTI11" bidirectional line)
 					(alternate "ADC3_EXTI11" bidirectional line)
-					(alternate "FSMC_D8" bidirectional line)
-					(alternate "FSMC_DA8" bidirectional line)
+					(alternate "FMC_D8" bidirectional line)
+					(alternate "FMC_DA8" bidirectional line)
+					(alternate "LTDC_G3" bidirectional line)
+					(alternate "SPI4_NSS" bidirectional line)
 					(alternate "TIM1_CH2" bidirectional line)
 				)
 				(pin bidirectional line
@@ -3571,8 +3623,10 @@
 							)
 						)
 					)
-					(alternate "FSMC_D9" bidirectional line)
-					(alternate "FSMC_DA9" bidirectional line)
+					(alternate "FMC_D9" bidirectional line)
+					(alternate "FMC_DA9" bidirectional line)
+					(alternate "LTDC_B4" bidirectional line)
+					(alternate "SPI4_SCK" bidirectional line)
 					(alternate "TIM1_CH3N" bidirectional line)
 				)
 				(pin bidirectional line
@@ -3592,8 +3646,10 @@
 							)
 						)
 					)
-					(alternate "FSMC_D10" bidirectional line)
-					(alternate "FSMC_DA10" bidirectional line)
+					(alternate "FMC_D10" bidirectional line)
+					(alternate "FMC_DA10" bidirectional line)
+					(alternate "LTDC_DE" bidirectional line)
+					(alternate "SPI4_MISO" bidirectional line)
 					(alternate "TIM1_CH3" bidirectional line)
 				)
 				(pin bidirectional line
@@ -3613,8 +3669,10 @@
 							)
 						)
 					)
-					(alternate "FSMC_D11" bidirectional line)
-					(alternate "FSMC_DA11" bidirectional line)
+					(alternate "FMC_D11" bidirectional line)
+					(alternate "FMC_DA11" bidirectional line)
+					(alternate "LTDC_CLK" bidirectional line)
+					(alternate "SPI4_MOSI" bidirectional line)
 					(alternate "TIM1_CH4" bidirectional line)
 				)
 				(pin bidirectional line
@@ -3637,8 +3695,9 @@
 					(alternate "ADC1_EXTI15" bidirectional line)
 					(alternate "ADC2_EXTI15" bidirectional line)
 					(alternate "ADC3_EXTI15" bidirectional line)
-					(alternate "FSMC_D12" bidirectional line)
-					(alternate "FSMC_DA12" bidirectional line)
+					(alternate "FMC_D12" bidirectional line)
+					(alternate "FMC_DA12" bidirectional line)
+					(alternate "LTDC_R7" bidirectional line)
 					(alternate "TIM1_BKIN" bidirectional line)
 				)
 				(pin power_out line
@@ -4220,6 +4279,7 @@
 					(alternate "ADC2_IN3" bidirectional line)
 					(alternate "ADC3_IN3" bidirectional line)
 					(alternate "ETH_COL" bidirectional line)
+					(alternate "LTDC_B5" bidirectional line)
 					(alternate "TIM2_CH4" bidirectional line)
 					(alternate "TIM5_CH4" bidirectional line)
 					(alternate "TIM9_CH2" bidirectional line)
@@ -4248,6 +4308,7 @@
 					(alternate "DAC_OUT1" bidirectional line)
 					(alternate "DCMI_HSYNC" bidirectional line)
 					(alternate "I2S3_WS" bidirectional line)
+					(alternate "LTDC_VSYNC" bidirectional line)
 					(alternate "SPI1_NSS" bidirectional line)
 					(alternate "SPI3_NSS" bidirectional line)
 					(alternate "USART2_CK" bidirectional line)
@@ -4299,6 +4360,7 @@
 					(alternate "ADC1_IN6" bidirectional line)
 					(alternate "ADC2_IN6" bidirectional line)
 					(alternate "DCMI_PIXCLK" bidirectional line)
+					(alternate "LTDC_G2" bidirectional line)
 					(alternate "SPI1_MISO" bidirectional line)
 					(alternate "TIM13_CH1" bidirectional line)
 					(alternate "TIM1_BKIN" bidirectional line)
@@ -4350,6 +4412,7 @@
 						)
 					)
 					(alternate "I2C3_SCL" bidirectional line)
+					(alternate "LTDC_R6" bidirectional line)
 					(alternate "RCC_MCO_1" bidirectional line)
 					(alternate "TIM1_CH1" bidirectional line)
 					(alternate "USART1_CK" bidirectional line)
@@ -4422,6 +4485,7 @@
 					(alternate "ADC2_EXTI11" bidirectional line)
 					(alternate "ADC3_EXTI11" bidirectional line)
 					(alternate "CAN1_RX" bidirectional line)
+					(alternate "LTDC_R4" bidirectional line)
 					(alternate "TIM1_CH4" bidirectional line)
 					(alternate "USART1_CTS" bidirectional line)
 					(alternate "USB_OTG_FS_DM" bidirectional line)
@@ -4444,6 +4508,7 @@
 						)
 					)
 					(alternate "CAN1_TX" bidirectional line)
+					(alternate "LTDC_R5" bidirectional line)
 					(alternate "TIM1_ETR" bidirectional line)
 					(alternate "USART1_RTS" bidirectional line)
 					(alternate "USB_OTG_FS_DP" bidirectional line)
@@ -4533,6 +4598,7 @@
 					(alternate "ADC1_IN8" bidirectional line)
 					(alternate "ADC2_IN8" bidirectional line)
 					(alternate "ETH_RXD2" bidirectional line)
+					(alternate "LTDC_R3" bidirectional line)
 					(alternate "TIM1_CH2N" bidirectional line)
 					(alternate "TIM3_CH3" bidirectional line)
 					(alternate "TIM8_CH2N" bidirectional line)
@@ -4558,6 +4624,7 @@
 					(alternate "ADC1_IN9" bidirectional line)
 					(alternate "ADC2_IN9" bidirectional line)
 					(alternate "ETH_RXD3" bidirectional line)
+					(alternate "LTDC_R6" bidirectional line)
 					(alternate "TIM1_CH3N" bidirectional line)
 					(alternate "TIM3_CH4" bidirectional line)
 					(alternate "TIM8_CH3N" bidirectional line)
@@ -4647,6 +4714,7 @@
 					(alternate "CAN2_RX" bidirectional line)
 					(alternate "DCMI_D10" bidirectional line)
 					(alternate "ETH_PPS_OUT" bidirectional line)
+					(alternate "FMC_SDCKE1" bidirectional line)
 					(alternate "I2C1_SMBA" bidirectional line)
 					(alternate "I2S3_SD" bidirectional line)
 					(alternate "SPI1_MOSI" bidirectional line)
@@ -4673,6 +4741,7 @@
 					)
 					(alternate "CAN2_TX" bidirectional line)
 					(alternate "DCMI_D5" bidirectional line)
+					(alternate "FMC_SDNE1" bidirectional line)
 					(alternate "I2C1_SCL" bidirectional line)
 					(alternate "TIM4_CH1" bidirectional line)
 					(alternate "USART1_TX" bidirectional line)
@@ -4695,7 +4764,7 @@
 						)
 					)
 					(alternate "DCMI_VSYNC" bidirectional line)
-					(alternate "FSMC_NL" bidirectional line)
+					(alternate "FMC_NL" bidirectional line)
 					(alternate "I2C1_SDA" bidirectional line)
 					(alternate "TIM4_CH2" bidirectional line)
 					(alternate "USART1_RX" bidirectional line)
@@ -4721,6 +4790,7 @@
 					(alternate "DCMI_D6" bidirectional line)
 					(alternate "ETH_TXD3" bidirectional line)
 					(alternate "I2C1_SCL" bidirectional line)
+					(alternate "LTDC_B6" bidirectional line)
 					(alternate "SDIO_D4" bidirectional line)
 					(alternate "TIM10_CH1" bidirectional line)
 					(alternate "TIM4_CH3" bidirectional line)
@@ -4747,6 +4817,7 @@
 					(alternate "DCMI_D7" bidirectional line)
 					(alternate "I2C1_SDA" bidirectional line)
 					(alternate "I2S2_WS" bidirectional line)
+					(alternate "LTDC_B7" bidirectional line)
 					(alternate "SDIO_D5" bidirectional line)
 					(alternate "SPI2_NSS" bidirectional line)
 					(alternate "TIM11_CH1" bidirectional line)
@@ -4772,6 +4843,7 @@
 					(alternate "ETH_RX_ER" bidirectional line)
 					(alternate "I2C2_SCL" bidirectional line)
 					(alternate "I2S2_CK" bidirectional line)
+					(alternate "LTDC_G4" bidirectional line)
 					(alternate "SPI2_SCK" bidirectional line)
 					(alternate "TIM2_CH3" bidirectional line)
 					(alternate "USART3_TX" bidirectional line)
@@ -4799,6 +4871,7 @@
 					(alternate "ADC3_EXTI11" bidirectional line)
 					(alternate "ETH_TX_EN" bidirectional line)
 					(alternate "I2C2_SDA" bidirectional line)
+					(alternate "LTDC_G5" bidirectional line)
 					(alternate "TIM2_CH4" bidirectional line)
 					(alternate "USART3_RX" bidirectional line)
 					(alternate "USB_OTG_HS_ULPI_D4" bidirectional line)
@@ -4929,6 +5002,7 @@
 					(alternate "ADC1_IN10" bidirectional line)
 					(alternate "ADC2_IN10" bidirectional line)
 					(alternate "ADC3_IN10" bidirectional line)
+					(alternate "FMC_SDNWE" bidirectional line)
 					(alternate "USB_OTG_HS_ULPI_STP" bidirectional line)
 				)
 				(pin bidirectional line
@@ -4974,6 +5048,7 @@
 					(alternate "ADC2_IN12" bidirectional line)
 					(alternate "ADC3_IN12" bidirectional line)
 					(alternate "ETH_TXD2" bidirectional line)
+					(alternate "FMC_SDNE0" bidirectional line)
 					(alternate "I2S2_ext_SD" bidirectional line)
 					(alternate "SPI2_MISO" bidirectional line)
 					(alternate "USB_OTG_HS_ULPI_DIR" bidirectional line)
@@ -4999,6 +5074,7 @@
 					(alternate "ADC2_IN13" bidirectional line)
 					(alternate "ADC3_IN13" bidirectional line)
 					(alternate "ETH_TX_CLK" bidirectional line)
+					(alternate "FMC_SDCKE0" bidirectional line)
 					(alternate "I2S2_SD" bidirectional line)
 					(alternate "SPI2_MOSI" bidirectional line)
 					(alternate "USB_OTG_HS_ULPI_NXT" bidirectional line)
@@ -5064,6 +5140,7 @@
 					)
 					(alternate "DCMI_D0" bidirectional line)
 					(alternate "I2S2_MCK" bidirectional line)
+					(alternate "LTDC_HSYNC" bidirectional line)
 					(alternate "SDIO_D6" bidirectional line)
 					(alternate "TIM3_CH1" bidirectional line)
 					(alternate "TIM8_CH1" bidirectional line)
@@ -5088,6 +5165,7 @@
 					)
 					(alternate "DCMI_D1" bidirectional line)
 					(alternate "I2S3_MCK" bidirectional line)
+					(alternate "LTDC_G6" bidirectional line)
 					(alternate "SDIO_D7" bidirectional line)
 					(alternate "TIM3_CH2" bidirectional line)
 					(alternate "TIM8_CH2" bidirectional line)
@@ -5161,6 +5239,7 @@
 					)
 					(alternate "DCMI_D8" bidirectional line)
 					(alternate "I2S3_CK" bidirectional line)
+					(alternate "LTDC_R2" bidirectional line)
 					(alternate "SDIO_D2" bidirectional line)
 					(alternate "SPI3_SCK" bidirectional line)
 					(alternate "UART4_TX" bidirectional line)
@@ -5295,8 +5374,8 @@
 						)
 					)
 					(alternate "CAN1_RX" bidirectional line)
-					(alternate "FSMC_D2" bidirectional line)
-					(alternate "FSMC_DA2" bidirectional line)
+					(alternate "FMC_D2" bidirectional line)
+					(alternate "FMC_DA2" bidirectional line)
 				)
 				(pin bidirectional line
 					(at 33.02 -48.26 180)
@@ -5316,8 +5395,8 @@
 						)
 					)
 					(alternate "CAN1_TX" bidirectional line)
-					(alternate "FSMC_D3" bidirectional line)
-					(alternate "FSMC_DA3" bidirectional line)
+					(alternate "FMC_D3" bidirectional line)
+					(alternate "FMC_DA3" bidirectional line)
 				)
 				(pin bidirectional line
 					(at 33.02 -50.8 180)
@@ -5358,7 +5437,11 @@
 							)
 						)
 					)
-					(alternate "FSMC_CLK" bidirectional line)
+					(alternate "DCMI_D5" bidirectional line)
+					(alternate "FMC_CLK" bidirectional line)
+					(alternate "I2S2_CK" bidirectional line)
+					(alternate "LTDC_G7" bidirectional line)
+					(alternate "SPI2_SCK" bidirectional line)
 					(alternate "USART2_CTS" bidirectional line)
 				)
 				(pin bidirectional line
@@ -5378,7 +5461,7 @@
 							)
 						)
 					)
-					(alternate "FSMC_NOE" bidirectional line)
+					(alternate "FMC_NOE" bidirectional line)
 					(alternate "USART2_RTS" bidirectional line)
 				)
 				(pin bidirectional line
@@ -5398,7 +5481,7 @@
 							)
 						)
 					)
-					(alternate "FSMC_NWE" bidirectional line)
+					(alternate "FMC_NWE" bidirectional line)
 					(alternate "USART2_TX" bidirectional line)
 				)
 				(pin bidirectional line
@@ -5418,7 +5501,12 @@
 							)
 						)
 					)
-					(alternate "FSMC_NWAIT" bidirectional line)
+					(alternate "DCMI_D10" bidirectional line)
+					(alternate "FMC_NWAIT" bidirectional line)
+					(alternate "I2S3_SD" bidirectional line)
+					(alternate "LTDC_B2" bidirectional line)
+					(alternate "SAI1_SD_A" bidirectional line)
+					(alternate "SPI3_MOSI" bidirectional line)
 					(alternate "USART2_RX" bidirectional line)
 				)
 				(pin bidirectional line
@@ -5438,8 +5526,8 @@
 							)
 						)
 					)
-					(alternate "FSMC_NCE2" bidirectional line)
-					(alternate "FSMC_NE1" bidirectional line)
+					(alternate "FMC_NCE2" bidirectional line)
+					(alternate "FMC_NE1" bidirectional line)
 					(alternate "USART2_CK" bidirectional line)
 				)
 				(pin bidirectional line
@@ -5459,8 +5547,8 @@
 							)
 						)
 					)
-					(alternate "FSMC_D13" bidirectional line)
-					(alternate "FSMC_DA13" bidirectional line)
+					(alternate "FMC_D13" bidirectional line)
+					(alternate "FMC_DA13" bidirectional line)
 					(alternate "USART3_TX" bidirectional line)
 				)
 				(pin bidirectional line
@@ -5481,8 +5569,8 @@
 						)
 					)
 					(alternate "DAC_EXTI9" bidirectional line)
-					(alternate "FSMC_D14" bidirectional line)
-					(alternate "FSMC_DA14" bidirectional line)
+					(alternate "FMC_D14" bidirectional line)
+					(alternate "FMC_DA14" bidirectional line)
 					(alternate "USART3_RX" bidirectional line)
 				)
 				(pin bidirectional line
@@ -5502,8 +5590,9 @@
 							)
 						)
 					)
-					(alternate "FSMC_D15" bidirectional line)
-					(alternate "FSMC_DA15" bidirectional line)
+					(alternate "FMC_D15" bidirectional line)
+					(alternate "FMC_DA15" bidirectional line)
+					(alternate "LTDC_B3" bidirectional line)
 					(alternate "USART3_CK" bidirectional line)
 				)
 				(pin bidirectional line
@@ -5526,8 +5615,8 @@
 					(alternate "ADC1_EXTI11" bidirectional line)
 					(alternate "ADC2_EXTI11" bidirectional line)
 					(alternate "ADC3_EXTI11" bidirectional line)
-					(alternate "FSMC_A16" bidirectional line)
-					(alternate "FSMC_CLE" bidirectional line)
+					(alternate "FMC_A16" bidirectional line)
+					(alternate "FMC_CLE" bidirectional line)
 					(alternate "USART3_CTS" bidirectional line)
 				)
 				(pin bidirectional line
@@ -5547,8 +5636,8 @@
 							)
 						)
 					)
-					(alternate "FSMC_A17" bidirectional line)
-					(alternate "FSMC_ALE" bidirectional line)
+					(alternate "FMC_A17" bidirectional line)
+					(alternate "FMC_ALE" bidirectional line)
 					(alternate "TIM4_CH1" bidirectional line)
 					(alternate "USART3_RTS" bidirectional line)
 				)
@@ -5569,7 +5658,7 @@
 							)
 						)
 					)
-					(alternate "FSMC_A18" bidirectional line)
+					(alternate "FMC_A18" bidirectional line)
 					(alternate "TIM4_CH2" bidirectional line)
 				)
 				(pin bidirectional line
@@ -5589,8 +5678,8 @@
 							)
 						)
 					)
-					(alternate "FSMC_D0" bidirectional line)
-					(alternate "FSMC_DA0" bidirectional line)
+					(alternate "FMC_D0" bidirectional line)
+					(alternate "FMC_DA0" bidirectional line)
 					(alternate "TIM4_CH3" bidirectional line)
 				)
 				(pin bidirectional line
@@ -5613,8 +5702,8 @@
 					(alternate "ADC1_EXTI15" bidirectional line)
 					(alternate "ADC2_EXTI15" bidirectional line)
 					(alternate "ADC3_EXTI15" bidirectional line)
-					(alternate "FSMC_D1" bidirectional line)
-					(alternate "FSMC_DA1" bidirectional line)
+					(alternate "FMC_D1" bidirectional line)
+					(alternate "FMC_DA1" bidirectional line)
 					(alternate "TIM4_CH4" bidirectional line)
 				)
 			)
@@ -13840,7 +13929,7 @@
 		)
 		(uuid "2dfcd099-917a-44b1-8357-fa8c2cefa0f8")
 	)
-	(text "SECTION 4: STM32F407 DECOUPLING (B.Cu UNDER U1) & OFFSET M2.5 SOLDER STANDOFFS"
+	(text "SECTION 4: STM32F429 DECOUPLING (B.Cu UNDER U1) & OFFSET M2.5 SOLDER STANDOFFS"
 		(exclude_from_sim no)
 		(at 259.08 166.37 0)
 		(effects
@@ -13852,7 +13941,7 @@
 		)
 		(uuid "6eb04359-bb4d-4ccd-aeb1-ffaebcdd8814")
 	)
-	(text "SECTION 1: STM32F407ZET6 MCU (100% GENERIC PORT NAMES, ALL 108 GPIOS EXPOSED)"
+	(text "SECTION 1: STM32F429ZGT6 MCU (100% GENERIC PORT NAMES, ALL 108 GPIOS EXPOSED)"
 		(exclude_from_sim no)
 		(at 20.066 20.828 0)
 		(effects
@@ -26980,7 +27069,7 @@
 		)
 	)
 	(symbol
-		(lib_id "MCU_ST_STM32F4:STM32F407ZETx")
+		(lib_id "MCU_ST_STM32F4:STM32F429ZGTx")
 		(at 101.6 134.62 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -26997,7 +27086,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "STM32F407ZET6"
+		(property "Value" "STM32F429ZGT6"
 			(at 116.84 33.02 0)
 			(effects
 				(font

@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "project": "STM32 SOM v3.3 (REV 3.3r3)",
   "mcu": {
-    "part": "STM32F407ZET6",
+    "part": "STM32F429ZGT6",
     "family": "STM32F4",
     "package": "LQFP144",
     "vdd_mv": 3300
@@ -13,8 +13,8 @@
     "hsi_enabled": true,
     "pll": {
       "source": "hse",
-      "m": 8,
-      "n": 168,
+      "m": 9,
+      "n": 189,
       "p": 2,
       "q": 7
     },
