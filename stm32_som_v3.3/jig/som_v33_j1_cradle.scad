@@ -141,10 +141,12 @@ module cradle_base() {
         }
 
         // Front orientation label engraved cleanly on front rim (clear of H4)
-        translate([33.5, 0.2, base_t - 0.5])
+        translate([32, 0.2, base_t - 0.5])
             linear_extrude(height = 0.8)
-                text("J1 FRONT (B.Cu UP)", size = 2.8, halign = "center", valign = "center",
-                     font = "Liberation Sans:style=Bold");
+                offset(r = 0.12) // Expands each stroke edge by 0.12 mm (+0.24 mm total width -> ~0.78 mm)
+                    text("J1 FRONT (B.Cu UP)", size = 2.8, halign = "center", valign = "center",
+                         font = "Liberation Sans:style=Bold");
+
     }
 }
 

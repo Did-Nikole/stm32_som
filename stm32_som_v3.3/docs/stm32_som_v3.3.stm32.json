@@ -1,0 +1,250 @@
+{
+  "schema_version": "1.0",
+  "project": "STM32 SOM v3.3 (REV 3.3r3)",
+  "mcu": {
+    "part": "STM32F407ZET6",
+    "family": "STM32F4",
+    "package": "LQFP144",
+    "vdd_mv": 3300
+  },
+  "clocks": {
+    "hse_hz": 16000000,
+    "lse_hz": 0,
+    "hsi_enabled": true,
+    "pll": {
+      "source": "hse",
+      "m": 8,
+      "n": 168,
+      "p": 2,
+      "q": 7
+    },
+    "sysclk_hz": 168000000,
+    "ahb_hz": 168000000,
+    "apb1_hz": 42000000,
+    "apb2_hz": 84000000,
+    "usb_hz": 48000000,
+    "flash_wait_states": 5
+  },
+  "pins": {
+    "PA13": {
+      "mode": "debug",
+      "signal": "SYS_JTMS-SWDIO",
+      "af": 0,
+      "net": "/SWDIO",
+      "label": "SWDIO",
+      "note": "J4 Pin 4 (1x5 2.54mm SWD header)"
+    },
+    "PA14": {
+      "mode": "debug",
+      "signal": "SYS_JTCK-SWCLK",
+      "af": 0,
+      "net": "/SWCLK",
+      "label": "SWCLK",
+      "note": "J4 Pin 2 (1x5 2.54mm SWD header)"
+    },
+    "PH0": {
+      "mode": "osc",
+      "signal": "RCC_OSC_IN",
+      "net": "/HSE_IN",
+      "label": "HSE_IN",
+      "note": "16 MHz crystal Y1 (ECS-160-12-33-AGN-TR)"
+    },
+    "PH1": {
+      "mode": "osc",
+      "signal": "RCC_OSC_OUT",
+      "net": "/HSE_OUT",
+      "label": "HSE_OUT",
+      "note": "16 MHz crystal Y1 (ECS-160-12-33-AGN-TR)"
+    },
+    "PA9": {
+      "mode": "gpio_input",
+      "signal": "USB_OTG_FS_VBUS",
+      "net": "/USB_VBUS_SENSE",
+      "pull": "none",
+      "label": "USB_VBUS_SENSE",
+      "note": "J2 USB-C VBUS sense divider (82k/33k) for AN4879 ROM DFU"
+    },
+    "PA11": {
+      "mode": "af",
+      "signal": "USB_OTG_FS_DM",
+      "af": 10,
+      "net": "/USB_DM",
+      "speed": "very_high",
+      "label": "USB_DM",
+      "note": "J2 USB-C OTG_FS D- (90-ohm diff pair, U3 USBLC6-2P6 ESD)"
+    },
+    "PA12": {
+      "mode": "af",
+      "signal": "USB_OTG_FS_DP",
+      "af": 10,
+      "net": "/USB_DP",
+      "speed": "very_high",
+      "label": "USB_DP",
+      "note": "J2 USB-C OTG_FS D+ (90-ohm diff pair, U3 USBLC6-2P6 ESD)"
+    },
+    "PB14": {
+      "mode": "af",
+      "signal": "USB_OTG_HS_DM",
+      "af": 12,
+      "net": "/OTG_HS_D-",
+      "speed": "very_high",
+      "label": "OTG_HS_DM",
+      "note": "Mezzanine J1.B65 (90-ohm diff pair, B64 GND guard)"
+    },
+    "PB15": {
+      "mode": "af",
+      "signal": "USB_OTG_HS_DP",
+      "af": 12,
+      "net": "/OTG_HS_D+",
+      "speed": "very_high",
+      "label": "OTG_HS_DP",
+      "note": "Mezzanine J1.B66 (90-ohm diff pair, B67 GND guard)"
+    },
+    "PB6": {
+      "mode": "af",
+      "signal": "I2C1_SCL",
+      "af": 4,
+      "net": "/I2C1_SCL",
+      "pull": "up",
+      "output_type": "open_drain",
+      "speed": "very_high",
+      "label": "I2C1_SCL",
+      "note": "Shared U5 24LC16B EEPROM + J6 JST-PH expansion (4.7k pull-up, U6 ESD)"
+    },
+    "PB7": {
+      "mode": "af",
+      "signal": "I2C1_SDA",
+      "af": 4,
+      "net": "/I2C1_SDA",
+      "pull": "up",
+      "output_type": "open_drain",
+      "speed": "very_high",
+      "label": "I2C1_SDA",
+      "note": "Shared U5 24LC16B EEPROM + J6 JST-PH expansion (4.7k pull-up, U6 ESD)"
+    },
+    "PB2": {
+      "mode": "gpio_output",
+      "net": "/STATUS_LED",
+      "pull": "none",
+      "output_type": "push_pull",
+      "speed": "low",
+      "initial_level": "low",
+      "label": "STATUS_LED",
+      "note": "BOOT1 / Onboard active-high Status LED D3 (via R9)"
+    },
+    "PC8": {
+      "mode": "af",
+      "signal": "SDIO_D0",
+      "af": 12,
+      "net": "/MCU_SD_D0",
+      "pull": "up",
+      "speed": "very_high",
+      "label": "SD_D0",
+      "note": "J5 microSD 4-bit SDIO via U4 EMIF06-MSD02N16"
+    },
+    "PC9": {
+      "mode": "af",
+      "signal": "SDIO_D1",
+      "af": 12,
+      "net": "/MCU_SD_D1",
+      "pull": "up",
+      "speed": "very_high",
+      "label": "SD_D1",
+      "note": "J5 microSD 4-bit SDIO via U4 EMIF06-MSD02N16"
+    },
+    "PC10": {
+      "mode": "af",
+      "signal": "SDIO_D2",
+      "af": 12,
+      "net": "/MCU_SD_D2",
+      "pull": "up",
+      "speed": "very_high",
+      "label": "SD_D2",
+      "note": "J5 microSD 4-bit SDIO via U4 EMIF06-MSD02N16"
+    },
+    "PC11": {
+      "mode": "af",
+      "signal": "SDIO_D3",
+      "af": 12,
+      "net": "/MCU_SD_D3",
+      "pull": "up",
+      "speed": "very_high",
+      "label": "SD_D3",
+      "note": "J5 microSD 4-bit SDIO via U4 EMIF06-MSD02N16"
+    },
+    "PC12": {
+      "mode": "af",
+      "signal": "SDIO_CK",
+      "af": 12,
+      "net": "/MCU_SD_CLK",
+      "pull": "none",
+      "speed": "very_high",
+      "label": "SD_CLK",
+      "note": "J5 microSD 4-bit SDIO via U4 EMIF06-MSD02N16"
+    },
+    "PD2": {
+      "mode": "af",
+      "signal": "SDIO_CMD",
+      "af": 12,
+      "net": "/MCU_SD_CMD",
+      "pull": "up",
+      "speed": "very_high",
+      "label": "SD_CMD",
+      "note": "J5 microSD 4-bit SDIO via U4 EMIF06-MSD02N16"
+    },
+    "PC7": {
+      "mode": "gpio_input",
+      "net": "/MCU_SD_DET",
+      "pull": "up",
+      "label": "SD_DET",
+      "note": "Active-low mechanical microSD card-detect (47k pull-up in U4)"
+    }
+  },
+  "peripherals": {
+    "SDIO": {
+      "enabled": true,
+      "mode": "sd_4bit_wide_bus",
+      "dma": {
+        "rx": {
+          "controller": 2,
+          "stream": 3,
+          "channel": 4,
+          "direction": "p2m"
+        }
+      },
+      "params": {
+        "bus_width": 4,
+        "card_detect_pin": "PC7",
+        "clock_hz": 24000000
+      }
+    },
+    "I2C1": {
+      "enabled": true,
+      "mode": "i2c_master_fast",
+      "params": {
+        "clock_hz": 400000,
+        "eeprom_part": "24LC16BT-I/OT",
+        "reserved_7bit_addrs": "0x50-0x57"
+      }
+    },
+    "USB_OTG_FS": {
+      "enabled": true,
+      "mode": "device_only",
+      "params": {
+        "connector": "J2 USB-C",
+        "vbus_sensing": true
+      }
+    },
+    "USB_OTG_HS": {
+      "enabled": true,
+      "mode": "internal_fs_phy",
+      "params": {
+        "connector": "Mezzanine J1.B65/B66",
+        "diff_impedance_ohm": 90
+      }
+    }
+  },
+  "constraints": {
+    "keep_swd": true
+  }
+}
