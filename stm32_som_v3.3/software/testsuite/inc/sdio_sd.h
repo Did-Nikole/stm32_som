@@ -56,4 +56,7 @@ bool sd_read_blocks(uint32_t lba, uint32_t count, uint8_t *buf);
  */
 bool sd_write_block(uint32_t lba, const uint8_t *buf);
 
+/** @brief Retrieve diagnostic stage & SDIO->STA from last sd_init() attempt. */
+void sd_get_last_diag(uint8_t *stage, uint32_t *sta, uint8_t *v2_ok);
+
 #endif /* SDIO_SD_H */

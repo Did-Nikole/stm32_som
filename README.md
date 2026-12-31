@@ -49,6 +49,7 @@ A compact, high-density **STM32F407 / STM32F429** System-on-Module (SOM) designe
 ├── archive/                 # Compressed archives of earlier hardware revisions
 │   ├── stm32_som_v1.tar.gz  # Revision 1 archive
 │   └── stm32_som_v3.tar.gz  # Revision 3 archive
+├── tools/                   # Reusable utilities (e.g. KiCad 9 assembly reference PDF generator)
 ├── LICENSE                  # MIT License (attribution required)
 └── README.md
 ```
@@ -105,8 +106,8 @@ Earlier hardware revisions are preserved in `archive/` as compressed tarballs:
 
 ## Credits & License
 
-- **Company:** [OpenAppt.com](https://OpenAppt.com)
+- **Company:** [OpenAppt NZ Ltd (OpenApptNZ.com)](https://OpenApptNZ.com)
 - **Author:** Nikole
 - **Co-Author:** Gemini
 
-Licensed under the **MIT License (Attribution Required)** — see [LICENSE](LICENSE) for full terms. You must retain the copyright and attribution notice (`OpenAppt.com — Author: Nikole, Co-Author: Gemini`) in all copies, derivative works, and documentation.
+Licensed under the **MIT License (Attribution Required)** — see [LICENSE](LICENSE) for full terms. You must retain the copyright and attribution notice (`OpenAppt NZ Ltd / OpenApptNZ.com — Author: Nikole, Co-Author: Gemini`) in all copies, derivative works, and documentation.

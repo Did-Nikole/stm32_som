@@ -12,6 +12,16 @@
 
 static uint16_t g_card_rca = 0U;
 static bool     g_card_sdhc = false;
+static uint8_t  g_sd_last_stage = 0U;
+static uint32_t g_sd_last_sta   = 0UL;
+static uint8_t  g_sd_v2_ok      = 0U;
+
+void sd_get_last_diag(uint8_t *stage, uint32_t *sta, uint8_t *v2_ok)
+{
+    if (stage) { *stage = g_sd_last_stage; }
+    if (sta)   { *sta   = g_sd_last_sta; }
+    if (v2_ok) { *v2_ok = g_sd_v2_ok; }
+}
 
 void sd_cd_init(void)
 {
@@ -55,18 +65,22 @@ static bool sd_send_cmd(uint8_t cmd_idx, uint32_t arg, uint32_t wait_resp, bool 
     while (1) {
         uint32_t sta = SDIO->STA;
         if ((sta & SDIO_STA_CTIMEOUT) != 0UL) {
+            g_sd_last_sta = sta;
             SDIO->ICR = SDIO_ICR_STATIC_FLAGS;
             return false;
         }
         if ((sta & SDIO_STA_CCRCFAIL) != 0UL) {
+            g_sd_last_sta = sta;
             SDIO->ICR = SDIO_ICR_STATIC_FLAGS;
             return !check_crc;
         }
         if ((sta & SDIO_STA_CMDREND) != 0UL) {
+            g_sd_last_sta = sta;
             SDIO->ICR = SDIO_ICR_STATIC_FLAGS;
             return true;
         }
         if ((uint32_t)(systick_get_ms() - start) >= SD_CMD_TIMEOUT_MS) {
+            g_sd_last_sta = sta;
             return false;
         }
     }
@@ -89,19 +103,23 @@ static bool sd_wait_transfer_state(void)
 
 bool sd_init(void)
 {
-    g_card_rca  = 0U;
-    g_card_sdhc = false;
+    g_card_rca      = 0U;
+    g_card_sdhc     = false;
+    g_sd_last_stage = 0U;
+    g_sd_last_sta   = 0UL;
+    g_sd_v2_ok      = 0U;
 
     RCC->AHB1ENR |= RCC_AHB1ENR_GPIOCEN | RCC_AHB1ENR_GPIODEN | RCC_AHB1ENR_DMA2EN;
     RCC->APB2ENR |= RCC_APB2ENR_SDIOEN;
     (void)RCC->APB2ENR;
 
-    /* PC8..PC12: SDIO_D0..D3, SDIO_CK (AF12, Push-Pull, Pull-Up, Very High speed). */
+    /* PC8..PC11: SDIO_D0..D3 (pull-up); PC12: SDIO_CK (no pull). */
     for (uint32_t pin = 8U; pin <= 12U; pin++) {
+        uint32_t pupd = (pin == 12U) ? 0UL : 1UL;
         GPIOC->MODER   = (GPIOC->MODER & ~(3UL << (pin * 2U))) | (2UL << (pin * 2U));
         GPIOC->OTYPER &= ~(1UL << pin);
         GPIOC->OSPEEDR = (GPIOC->OSPEEDR & ~(3UL << (pin * 2U))) | (3UL << (pin * 2U));
-        GPIOC->PUPDR   = (GPIOC->PUPDR & ~(3UL << (pin * 2U))) | (1UL << (pin * 2U));
+        GPIOC->PUPDR   = (GPIOC->PUPDR & ~(3UL << (pin * 2U))) | (pupd << (pin * 2U));
         GPIOC->AFR[1]  = (GPIOC->AFR[1] & ~(0xFUL << ((pin - 8U) * 4U))) |
                          ((uint32_t)SDIO_AF << ((pin - 8U) * 4U));
     }
@@ -121,9 +139,10 @@ bool sd_init(void)
     /* Power on and start 1-bit clock <= 400 kHz: 48 MHz / (118 + 2) = 400 kHz. */
     SDIO->POWER = SDIO_POWER_PWRCTRL_ON;
     SDIO->CLKCR = 118UL | SDIO_CLKCR_CLKEN;
-    systick_delay_ms(2UL);
+    systick_delay_ms(10UL);
 
     /* CMD0: GO_IDLE_STATE */
+    g_sd_last_stage = 1U;
     if (!sd_send_cmd(0U, 0UL, 0UL, false)) return false;
 
     /* CMD8: SEND_IF_COND (2.7-3.6V, check pattern 0xAA) */
@@ -131,6 +150,7 @@ bool sd_init(void)
     if (sd_send_cmd(8U, 0x000001AAUL, SDIO_CMD_WAITRESP_SHORT, true)) {
         if ((SDIO->RESP1 & 0xFFUL) == 0xAAUL) {
             v2_card = true;
+            g_sd_v2_ok = 1U;
         }
     }
 
@@ -138,7 +158,9 @@ bool sd_init(void)
     uint32_t start = systick_get_ms();
     uint32_t ocr = 0UL;
     while (1) {
+        g_sd_last_stage = 2U;
         if (!sd_send_cmd(55U, 0UL, SDIO_CMD_WAITRESP_SHORT, true)) return false;
+        g_sd_last_stage = 3U;
         uint32_t acmd41_arg = 0x80100000UL | (v2_card ? 0x40000000UL : 0UL);
         if (!sd_send_cmd(41U, acmd41_arg, SDIO_CMD_WAITRESP_SHORT, false)) return false;
         ocr = SDIO->RESP1;
@@ -146,6 +168,7 @@ bool sd_init(void)
             break;
         }
         if ((uint32_t)(systick_get_ms() - start) >= 1000UL) {
+            g_sd_last_stage = 4U;
             return false;
         }
         systick_delay_ms(5UL);
@@ -153,34 +176,41 @@ bool sd_init(void)
     g_card_sdhc = ((ocr & 0x40000000UL) != 0UL);
 
     /* CMD2: ALL_SEND_CID (R2 long response, no CRC7 check) */
+    g_sd_last_stage = 5U;
     if (!sd_send_cmd(2U, 0UL, SDIO_CMD_WAITRESP_LONG, false)) return false;
 
     /* CMD3: SEND_RELATIVE_ADDR */
+    g_sd_last_stage = 6U;
     if (!sd_send_cmd(3U, 0UL, SDIO_CMD_WAITRESP_SHORT, true)) return false;
     g_card_rca = (uint16_t)(SDIO->RESP1 >> 16U);
 
     /* CMD7: SELECT_CARD */
+    g_sd_last_stage = 7U;
     if (!sd_send_cmd(7U, (uint32_t)g_card_rca << 16U, SDIO_CMD_WAITRESP_SHORT, true)) {
         return false;
     }
 
     /* CMD16: SET_BLOCKLEN = 512 bytes (required for SDSC, harmless on SDHC) */
     if (!g_card_sdhc) {
+        g_sd_last_stage = 8U;
         if (!sd_send_cmd(16U, SD_BLOCK_SIZE, SDIO_CMD_WAITRESP_SHORT, true)) {
             return false;
         }
     }
 
     /* Switch to 4-bit wide bus via ACMD6 (arg = 2). */
+    g_sd_last_stage = 9U;
     if (!sd_send_cmd(55U, (uint32_t)g_card_rca << 16U, SDIO_CMD_WAITRESP_SHORT, true)) {
         return false;
     }
+    g_sd_last_stage = 10U;
     if (!sd_send_cmd(6U, 2UL, SDIO_CMD_WAITRESP_SHORT, true)) {
         return false;
     }
 
     /* Ramp SDIO_CK to 24 MHz (48 MHz / (0 + 2)) in 4-bit mode. */
     SDIO->CLKCR = 0UL | SDIO_CLKCR_CLKEN | SDIO_CLKCR_WIDBUS_4B;
+    g_sd_last_stage = 0U;
     return true;
 }
 
