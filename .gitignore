@@ -6,6 +6,7 @@ fp-info-cache
 *.lck
 *.kicad_pcb-bak
 *.kicad_sch-bak
+*.kicad_prl
 *-cache.lib
 *_autosave-*
 ~*.lck
