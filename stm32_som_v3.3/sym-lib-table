@@ -14,6 +14,7 @@
   (lib (name "Amplifier_Operational")(type "KiCad")(uri "/usr/share/kicad/symbols/Amplifier_Operational.kicad_sym")(options "")(descr ""))
   (lib (name "Diode")(type "KiCad")(uri "/usr/share/kicad/symbols/Diode.kicad_sym")(options "")(descr ""))
   (lib (name "Regulator_Linear")(type "KiCad")(uri "/usr/share/kicad/symbols/Regulator_Linear.kicad_sym")(options "")(descr ""))
+  (lib (name "Regulator_Switching")(type "KiCad")(uri "/usr/share/kicad/symbols/Regulator_Switching.kicad_sym")(options "")(descr ""))
   (lib (name "Power_Protection")(type "KiCad")(uri "/usr/share/kicad/symbols/Power_Protection.kicad_sym")(options "")(descr ""))
   (lib (name "power")(type "KiCad")(uri "/usr/share/kicad/symbols/power.kicad_sym")(options "")(descr ""))
   (lib (name "stm32_swd")(type "KiCad")(uri "${KIPRJMOD}/../libraries/stm32_swd.kicad_sym")(options "")(descr "Standardized STM32 SWD debug header symbols"))
